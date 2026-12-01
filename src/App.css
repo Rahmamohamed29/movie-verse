@@ -1,0 +1,31 @@
+
+/* Sunset Moviema Theme */
+
+/* Light Mode */
+:root {
+  --bg-primary: #FFF0E8;
+  --bg-secondary: #FFFFFF;
+  --text-primary: #241A2B;
+  --text-secondary: #725F69;
+  --accent: #FF8659;
+  --accent-secondary: #E6A17E;
+  --border-color: #F0D8CC;
+}
+
+/* Dark Mode */
+.dark {
+  --bg-primary: #241A2B;
+  --bg-secondary: #302438;
+  --text-primary: #FFF0E8;
+  --text-secondary: #D0B9C1;
+  --accent: #FF8659;
+  --accent-secondary: #E6A17E;
+  --border-color: #493747;
+}
+
+/* Global Styles */
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
